@@ -32,7 +32,52 @@
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Any (web browser)",
   "inLanguage": ["ko", "en"],
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "image": [
+    "https://suapapa79.github.io/EU-Machinery-Check/og-image.png"
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "RYUCO"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://suapapa79.github.io/EU-Machinery-Check/",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": 0,
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "US"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "DAY"
+        }
+      }
+    }
+  },
   "publisher": { "@type": "Organization", "name": "RYUCO" },
   "description": "Free 15-question scope checker for Regulation (EU) 2023/1230: applicability, Annex I Part A / Part B, conformity assessment route and the transitional provisions. Runs locally in the browser."
 }
